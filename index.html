@@ -117,7 +117,7 @@ html.grid{background-image:linear-gradient(#e3f0f9 1px,transparent 1px),linear-g
 
 <section class="screen" id="s1">
  <h1 aria-label="popup gift">pop<br>up<br>gift</h1><div id="heart"></div>
- <div class="hb"><p><span class="k" lang="ko">선물이 왔어요</span><br>送朋友一樣<br>明年會用到的東西</p><div id="hgift" class="cat"></div></div>
+ <div class="hb"><p><span class="k" lang="ko">선물이 왔어요</span><br>送朋友一樣<br>2027 會用到的東西</p><div id="hgift" class="cat"></div></div>
  <button class="go" data-go="2">選一個</button>
 </section>
 
@@ -164,27 +164,27 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 /* ───────── 文案在這裡：n 名稱、t 打開看到的話（\n 是換行）、k 韓文小字─────────
    順序請不要調動，舊的分享連結會認順序 */
 const ITEMS=[
-{n:'票根',t:'明年搶票\n都搶得到',k:'내년엔 티켓팅 성공!'},
-{n:'鑰匙',t:'明年住進\n喜歡的地方',k:'내년엔 좋은 집으로!'},
-{n:'零錢包',t:'明年錢夠用\n還有剩',k:'내년엔 지갑 빵빵!'},
-{n:'碗',t:'明年每一餐\n都好好吃',k:'내년에도 맛있게 먹자!'},
-{n:'面紙',t:'明年只為了\n好事哭',k:'기쁜 일로만 울기!'},
-{n:'信',t:'明年有人\n很喜歡你',k:'내년엔 사랑받을 거야!'},
-{n:'識別證',t:'明年每天\n準時下班',k:'내년엔 매일 칼퇴!'},
-{n:'行李箱',t:'明年去\n很遠的地方玩',k:'내년엔 멀리 떠나자!'},
+{n:'票根',t:'2027 搶票\n都搶得到',k:'내년엔 티켓팅 성공!'},
+{n:'鑰匙',t:'2027 住進\n喜歡的地方',k:'내년엔 좋은 집으로!'},
+{n:'零錢包',t:'2027 錢夠用\n還有剩',k:'내년엔 지갑 빵빵!'},
+{n:'碗',t:'2027 每一餐\n都好好吃',k:'내년에도 맛있게 먹자!'},
+{n:'面紙',t:'2027 只為了\n好事哭',k:'기쁜 일로만 울기!'},
+{n:'信',t:'2027 有人\n很喜歡你',k:'내년엔 사랑받을 거야!'},
+{n:'識別證',t:'2027 每天\n準時下班',k:'내년엔 매일 칼퇴!'},
+{n:'行李箱',t:'2027 去\n很遠的地方玩',k:'내년엔 멀리 떠나자!'},
 /* 沒出現在下面 MENU 裡的是舊版，留著讓之前傳出去的連結還能打開 */
-{n:'檯燈',t:'明年回家\n都有一盞燈',k:'내년엔 따뜻한 집!'},
-{n:'椅子',t:'明年累了\n就坐一下',k:'힘들면 쉬어가!'},
-{n:'床',t:'明年每天\n都睡得飽',k:'내년엔 꿀잠!'},
-{n:'沙發',t:'明年週末\n可以躺整天',k:'주말엔 뒹굴뒹굴!'},
-{n:'鏡子',t:'明年照鏡子\n都覺得好看',k:'거울 볼 때마다 예쁨!'},
-{n:'馬克杯',t:'明年早上\n來得及喝咖啡',k:'여유로운 아침!'},
-{n:'花瓶',t:'明年常常\n有人送你花',k:'내년엔 꽃길만!'},
-{n:'抽屜櫃',t:'明年房間\n不會再亂了',k:'내년엔 정리 끝!'},
-{n:'檯燈',t:'明年天黑前\n就到家',k:'해 지기 전에 퇴근!'},
-{n:'床',t:'明年每天\n睡到自然醒',k:'매일 늦잠 자자!'},
-{n:'鏡子',t:'明年怎麼拍\n都好看',k:'어떻게 찍어도 예쁨!'},
-{n:'花瓶',t:'明年沒過節\n也收到花',k:'아무 날도 아닌데 꽃!'}];
+{n:'檯燈',t:'2027 回家\n都有一盞燈',k:'내년엔 따뜻한 집!'},
+{n:'椅子',t:'2027 累了\n就坐一下',k:'힘들면 쉬어가!'},
+{n:'床',t:'2027 每天\n都睡得飽',k:'내년엔 꿀잠!'},
+{n:'沙發',t:'2027 週末\n可以躺整天',k:'주말엔 뒹굴뒹굴!'},
+{n:'鏡子',t:'2027 照鏡子\n都覺得好看',k:'거울 볼 때마다 예쁨!'},
+{n:'馬克杯',t:'2027 早上\n來得及喝咖啡',k:'여유로운 아침!'},
+{n:'花瓶',t:'2027 常常\n有人送你花',k:'내년엔 꽃길만!'},
+{n:'抽屜櫃',t:'2027 房間\n不會再亂了',k:'내년엔 정리 끝!'},
+{n:'檯燈',t:'2027 天黑前\n就到家',k:'해 지기 전에 퇴근!'},
+{n:'床',t:'2027 每天\n睡到自然醒',k:'매일 늦잠 자자!'},
+{n:'鏡子',t:'2027 怎麼拍\n都好看',k:'어떻게 찍어도 예쁨!'},
+{n:'花瓶',t:'2027 沒過節\n也收到花',k:'아무 날도 아닌데 꽃!'}];
 /* 現在選單上的八個：鑰匙、碗、面紙、檯燈、床、票根、鏡子、花瓶（數字是上面從 0 數起的順序） */
 const MENU=[1,3,4,16,17,0,18,19];
 
@@ -480,7 +480,7 @@ const YEL='#fbeeb0', SIL='#dfe3e7';
 const PAPER=[['藍白格',BLUE,0],['寶寶藍',BLUE,1],['小愛心','#fff',2],['黑','#222',1],['奶油黃',YEL,2],['黃白格',YEL,2],['黑白棋盤','#222',2],['藍條紋',BLUE,3],['點點','#222',3],['星星',BLUE,0],['蝴蝶結',SIL,0],['2027','#fff',0],['親親','#fff',2],['小貓',BLUE,1]];
 const SECRET=12; /* 第 12 個之後是點小貓五下才會出現的隱藏款 */
 /* 小貓的悄悄話：解鎖後每點五下說一句 */
-const WHISPER=['偷偷說，你今年也很棒','房間亂一點也沒關係','明年也要常常回家','再親要收費了','想睡就去睡嘛'];
+const WHISPER=['偷偷說，你今年也很棒','房間亂一點也沒關係','2027 也要常常回家','再親要收費了','想睡就去睡嘛'];
 const RIB=[['黑',INK,'#999','#fff'],['白','#fff',INK,INK],['寶寶藍',BLUE,INK,INK],['奶油黃',YEL,INK,INK]];
 const fresh=()=>({i:MENU[0],p:0,r:0,t:null});
 let S=fresh(), step=1, visitor=false;
@@ -618,7 +618,7 @@ function drawCard(){const c=$('cardCv').getContext('2d'),M=84;c.fillStyle='#fefd
  sticker(c,RIBBON,902,880,15,.24);sticker(c,HEART,130,1392,13,-.16);const h=(x,y,z,q)=>{c.save();c.translate(x,y);c.rotate(q);c.fillStyle=BLUE;SH[3].forEach((l,j)=>[...l].forEach((k,i)=>{if(k==='b')c.fillRect(i*z,j*z,z+.6,z+.6)}));c.restore()};h(120,900,15,-.2);h(900,1210,13,.2);h(330,1420,11,.15);
  sticker(c,cat('kiss'),812,1480,16,0);c.fillStyle='#4f82a8';c.font='66px '+KOR;c.fillText('쪽!',528,1456);
  c.fillStyle=INK;c.font='44px '+PIX;c.fillText('popup gift',M,1812);c.textAlign='right';c.fillText('smooch',1080-M,1812);const sw=c.measureText('smooch').width;c.textAlign='left';art(c,KISS,1080-M-sw-58,1798,77,49)}
-async function fonts(){if(document.fonts)await Promise.race([Promise.all([document.fonts.load('40px Pix','2027'),document.fonts.load('40px Cubic','明年'),document.fonts.load('40px Kor','쪽'),document.fonts.load('300 40px "Noto Sans TC"',words())]).catch(()=>{}),new Promise(r=>setTimeout(r,2500))])}
+async function fonts(){if(document.fonts)await Promise.race([Promise.all([document.fonts.load('40px Pix','2027'),document.fonts.load('40px Cubic','2027'),document.fonts.load('40px Kor','쪽'),document.fonts.load('300 40px "Noto Sans TC"',words())]).catch(()=>{}),new Promise(r=>setTimeout(r,2500))])}
 
 /* ───────── 5 撕包裝紙 ───────── */
 let T=null;
